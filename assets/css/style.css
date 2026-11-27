@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+/* global */
+:root {
+  --text-color: #272d38;
+  --main-color: #f6f6f6;
+  --secondry-color: #8eadd5;
+}
+.fs-14 {
+  font-size: 14px;
+}
+.fs-15 {
+  font-size: 15px;
+}
+
+.fs-12 {
+  font-size: 12px;
+}
+.fs-18 {
+  font-size: 18px;
+}
+
+.fs-32 {
+  font-size: 32px;
+}
+.fs-40 {
+  font-size: 40px;
+}
+.px-32 {
+  padding-right: 32px !important;
+  padding-left: 32px !important;
+}
+.pb-32 {
+  padding-bottom: 32px !important;
+}
+.rounded-20 {
+  border-radius: 20px;
+}
+
+.text-color {
+  color: var(--text-color);
+}
+.main-color {
+  background-color: var(--main-color);
+}
+.secondry-color {
+  background-color: var(--secondry-color);
+}
+/* global */
+body,
+html {
+  overflow-x: hidden;
+}
+header {
+  .glow {
+    width: 449px;
+    height: 449px;
+    top: -50%;
+    left: -50%;
+    background-color: #8eadd55b;
+    filter: blur(153px);
+  }
+  .hero {
+    min-height: calc(100vh - 72.8px);
+    .image-container {
+      max-width: 358px;
+      width: 100%;
+    }
+  }
+}
+
+.branding {
+  .glow {
+    width: 449px;
+    height: 449px;
+    top: 30%;
+    right: -70%;
+    background-color: #8eadd55b;
+    filter: blur(153px);
+  }
+  margin-top: 88px;
+  margin-bottom: 88px;
+  .image-container {
+    width: 100%;
+    max-width: 375px;
+  }
+}
+.client-reviews {
+  .reviews-carousel {
+    align-items: center !important;
+    .reviews-image {
+      width: 129px !important;
+    }
+  }
+}
+
+.client-reviews {
+  align-items: center !important;
+  .client-button {
+    width: 16px !important;
+    height: 16px !important;
+    border: 3px solid var(--secondry-color);
+  }
+  .client-button.active {
+    width: 24px !important;
+    height: 24px !important;
+    background-color: var(--secondry-color);
+  }
+}
+
+.contact {
+  .info {
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 56px 35px;
+    p {
+      margin-bottom: 24px;
+    }
+  }
+}
+
+footer {
+  .row {
+    padding-top: 105px;
+    .info {
+      padding-bottom: 72px;
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .fs-md-20 {
+    font-size: 20px !important;
+  }
+  .fs-md-24 {
+    font-size: 24px !important;
+  }
+  .fs-60-md {
+    font-size: 60px !important;
+  }
+  .fs-30-md {
+    font-size: 30px !important;
+  }
+  .fs-md-16 {
+    font-size: 16px !important;
+  }
+
+  .fs-md-48 {
+    font-size: 48px !important;
+  }
+
+  .fs-md-18 {
+    font-size: 18px !important;
+  }
+}
+@media (min-width: 992px) {
+  .fs-lg-48 {
+    font-size: 48px !important;
+  }
+  .fs-lg-64 {
+    font-size: 64px;
+  }
+  header {
+    .glow {
+      width: 679px;
+      height: 679px;
+    }
+    .hero {
+      min-height: calc(100vh - 91px);
+      .info {
+        p {
+          font-size: 18px;
+          margin-bottom: 40px !important;
+        }
+      }
+      .image-container {
+        width: 450px;
+      }
+    }
+  }
+  .branding {
+    .glow {
+      width: 679px;
+      height: 679px;
+    }
+    margin-top: 120px;
+    margin-bottom: 120px;
+    .image-container {
+      max-width: 450px;
+    }
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1076px;
+  }
+  .contact {
+    padding: 0 90px;
+  }
+}
